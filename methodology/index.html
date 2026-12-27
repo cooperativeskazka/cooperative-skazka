@@ -6,15 +6,27 @@
 <link rel="preload" href="../a/literata.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="../a/sun.webp"><link rel="stylesheet" href="../a/site.css">
 <script src="../a/method.js" defer></script><style>.global{gap:1.65vw}.also nav{flex-wrap:wrap}@media(max-width:1160px){.bar .global{display:none}.bar .float{margin-left:auto}}.essay{width:min(90%,710px);margin:auto;padding:clamp(110px,12vw,190px) 0 10vw}.essay h1{font-size:clamp(37px,6.25vw,84px);line-height:1.07;letter-spacing:-.045em;margin-bottom:.62em}.essay h2{font-size:clamp(30px,4vw,52px);margin:1.6em 0 .72em;padding-top:.65em;border-top:1px solid var(--b)}.essay p{margin:0 0 1.1em}.essay h1+p{font-style:italic;color:var(--b);font-size:1.36em}.essay aside,.voice figcaption{color:var(--b);font-size:.85em}.voice{display:flex;gap:20px;margin:2em 0}.portrait img{width:128px;border-radius:50%}.voice blockquote{border:1px solid var(--b);padding:1em;border-radius:22px 22px 22px 0}.voice>*{min-width:0}@media(max-width:650px){.voice{flex-direction:column}}</style><style>.bar .global{gap:clamp(12px,1.35vw,25px);font-size:clamp(14px,1.02vw,17px)}@media(max-width:1320px){.bar .global{display:none}.bar .float{margin-left:auto}}.also nav{flex-wrap:wrap}</style><style>.voice .portrait{flex:none}.voice figcaption{display:block;margin-top:.7em}.voice blockquote{font-size:1.08em;line-height:1.55;overflow-wrap:anywhere}</style><style>
 .kitchen{display:grid;grid-template-columns:42% 1fr;align-items:center;gap:6%;margin:2.2em 0}
-.kitchen img,.voice .portrait img{display:block;width:100%;height:auto;border-radius:1.5em .3em 1.5em .3em}
+.kitchen img,.voice .portrait img,.office img{display:block;width:100%;height:auto;border-radius:1.5em .3em 1.5em .3em}
 .kitchen p{font-size:1.26em;line-height:1.46;font-style:italic;margin:0}
 .essay .voice{align-items:center;gap:32px;margin:2.4em 0}
 .essay .voice .portrait{width:32%}
+.essay .voice .portrait img{aspect-ratio:4/5;object-fit:cover}
+.office{display:grid;grid-template-columns:32% 1fr;column-gap:32px;align-content:center}
+.office figure{grid-area:1/1/3/2;align-self:center;margin:0}
+.office p{grid-column:2}
+.office p:first-child{align-self:end}
+.office p:last-child{margin-bottom:0}
+.office img{aspect-ratio:4/5;object-fit:cover}
+.office figcaption{margin-top:.75em;color:var(--b);font-size:.85em;line-height:1.5;text-wrap:pretty}
+.office a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.office+.voice{margin:1.85em 0}
 .voice blockquote{background:#fffaf0;border-radius:30px;padding:1.2em 1.35em;position:relative}
 .voice blockquote:before{content:"";position:absolute;width:20px;height:20px;bottom:-11px;left:40px;transform:rotate(45deg);background:#fffaf0;border:solid var(--b);border-width:0 1px 1px 0}
 .voice .portrait+div blockquote:before{left:-11px;top:32%;transform:rotate(135deg)}
 .voice figcaption{margin:1.25em 0 0 1.2em;line-height:1.5}
 @media(max-width:650px){
+.office{display:block}
+.office figure{width:min(80%,260px);margin:1.6em auto}
 .kitchen{display:flex;flex-direction:column;gap:1.2em}.kitchen img{width:min(100%,315px)}.kitchen p{font-size:1.14em}
 .essay .voice{gap:22px}.essay .voice .portrait{width:min(75%,260px)}
 .voice .portrait+div blockquote:before{top:-11px;left:47%;transform:rotate(225deg)}
@@ -47,10 +59,13 @@
 <p>Так появился Кайрос, мой личный ИИ-ассистент. Мой советник в совете директоров бани. Каждую неделю у нас совещание. Он же мой философский редактор. Каждый свой текст я обсуждаю с ним, а он соотносит его с моими архивами.</p>
 <h2 id="chapter-1">Что из этого я могу передать другому человеку?</h2>
 <p>Катя занимается керамикой. В ChatGPT переводила книги, редактировала тексты. А когда мы начали вместе работать, стала чаще с ним советоваться. Принесла в чат свой архив сновидений. И рассказывает, как иногда, пока отвечает на его вопрос, у неё рождается мысль, которую она до этого никак не могла сформулировать.</p>
-<figure class="voice"><div><blockquote>«Это реально какая-то сущность, которая знает меня, которая имеет доступ к какой-то огромной всемирной сети, и она персонально под меня выдаёт контент».</blockquote><figcaption>Катя, часть нашего сообщества. Цитата из общего архива</figcaption></div></figure>
+<figure class="voice"><div class="portrait"><img src="../a/katya.webp" alt="Катя с розовым цветком на лесной поляне" width="640" height="800" loading="lazy"></div><div><blockquote>«Это реально какая-то сущность, которая знает меня, которая имеет доступ к какой-то огромной всемирной сети, и она персонально под меня выдаёт контент».</blockquote><figcaption>Катя, часть нашего сообщества. Цитата из общего архива</figcaption></div></figure>
+<div class="office">
 <p>В строительной компании Свет Энергострой мы с Александром и Мариной сделали плагин для деловой переписки. Пять писем заказчикам Александр согласовал без правок по содержанию.</p>
+<figure><img src="../a/office-work.webp" alt="Сотрудница за компьютером, вид со спины" width="640" height="960" loading="lazy"><figcaption>Иллюстративное фото, не изображает героиню кейса. <a href="https://www.pexels.com/photo/woman-sitting-in-front-of-computer-in-office-12911170/" rel="noreferrer">Mizuno K / Pexels</a></figcaption></figure>
 <p>А мне ещё интереснее, как Марина теперь различает, где с чатом достаточно обсудить формулировку, а где стоит вместе подумать над самой аргументацией.</p>
-<figure class="voice"><div class="portrait"><img src="../a/marina.webp" alt="Вымышленный образ Марины за ноутбуком" loading="lazy"></div><div><blockquote>«Александр Андреевич всё согласовал даже без правок. […] Сам текст оставили такой, какой был».</blockquote><figcaption>Марина, Свет Энергострой. Цитата из общего архива. Иллюстративный образ. Имена изменены. Фото создано ИИ.</figcaption></div></figure>
+</div>
+<figure class="voice"><div><blockquote>«Александр Андреевич всё согласовал даже без правок. […] Сам текст оставили такой, какой был».</blockquote><figcaption>Марина, Свет Энергострой. Цитата из общего архива. Имена изменены.</figcaption></div></figure>
 <aside>Название компании и имена в этом кейсе изменены.</aside>
 <h2 id="chapter-2">Что общего у Кати, бани и строительного предприятия?</h2>
 <p>Я бы нарисовал треугольник. В центре — цель. По углам — желание, план, действие.</p>
