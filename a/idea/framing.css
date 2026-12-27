@@ -1,0 +1,56 @@
+/* Original illustration layers on our-story only. All motion remains in site.css. */
+.morning .cloud.one{width:3.6%;left:13%;top:14%}
+.morning .cloud.two{width:3%;left:84%;top:11%}
+.morning .cloud img{border-radius:50%}
+.network .centre{background:#20231f;outline-offset:.5em}
+.network .centre img{width:70%;height:100%;object-fit:contain;margin:auto}
+.our-story .ribbon img{object-position:50% 4%}
+.our-story .excerpt img{object-position:50% 68%}
+.our-story .cases article+article .excerpt img{object-position:52% 62%}
+.our-story .ending{width:min(495px,78%)}
+.our-story .ending img{border-radius:0}
+.morning .fir,.morning .guides{width:min(31.5%,49svh);height:auto;bottom:auto;top:20%}
+.morning .fir{left:-2.75%}
+.morning .guides{right:-2.75%}
+.morning .guides img,.morning .fir img{width:100%;height:auto}
+@media(max-width:759px){
+.morning .cloud.one{left:7%;top:5.5%;width:6%}
+.morning .cloud.two{left:85%;top:4.5%;width:5.2%}
+.our-story .ribbon{height:62vw}}
+.morning .field{width:min(49%,76svh);top:53%}
+@media(min-width:981px) and (max-width:1180px){
+.morning .fir,.morning .guides{width:29%;top:26%}
+.morning .fir{left:-3.5%}.morning .guides{right:-3.5%}
+.morning .field{width:48.5%;top:57.5%}
+}
+@media(min-width:760px) and (max-width:980px){
+.morning .fir,.morning .guides{width:32%;top:45%}
+.morning .fir{left:-9%}.morning .guides{right:-9%}
+.morning .field{width:min(50%,39svh);top:69%}}
+@media(max-width:759px){
+.morning .field{width:min(49%,28svh);top:76%}
+.morning .fir,.morning .guides{width:min(44%,24svh);top:57%}
+.morning .fir{left:-7.5%}.morning .guides{right:-7.5%}
+}
+@media(min-width:470px) and (max-width:759px){
+.morning .fir,.morning .guides{top:58%;width:min(34%,209px)}
+.morning .field{top:76%;width:min(44%,245px)}}
+@media(min-width:760px) and (max-height:570px){
+.morning .field{width:28%;top:73%}
+.morning .fir,.morning .guides{width:28%;top:41%}
+.morning .fir{left:-10%}.morning .guides{right:-10%}}
+
+@media(max-width:454px) and (max-height:810px){
+.morning .fir,.morning .guides{top:61.8%;width:min(41%,22.5svh)}
+.morning .field{width:44%;top:80%}}
+@media(min-width:385px) and (max-width:454px) and (max-height:860px){
+.morning .fir,.morning .guides{top:62%;width:min(42%,21.5svh)}.morning .field{top:80%;width:43%}}
+@media(min-width:385px) and (max-width:412px) and (min-height:825px){
+.morning .fir,.morning .guides{top:57%;width:44%}.morning .field{top:76%;width:49%}}
+@media(min-width:1181px) and (max-height:865px){.morning .field{top:56%}}
+@media(min-width:1980px){.morning .field{top:58%}}
+@media(min-width:391px) and (max-width:454px) and (max-height:792px){
+.morning .fir,.morning .guides{top:66%;width:min(38%,158px)}
+.morning .field{width:min(39%,180px);top:82%}}
+@media(min-width:375px) and (max-width:390px) and (max-height:750px){
+.morning .fir,.morning .guides{top:64%}}
