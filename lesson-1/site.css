@@ -147,9 +147,10 @@ input[type=checkbox]{flex-shrink:0;width:23px;height:23px;margin:3px 0 0;accent-
 .next-stage{text-align:center;padding:2.5rem 0 0}
 .next-stage p+p{font:600 clamp(2rem,3.3vw,3.2rem)/1.1 Title;color:var(--pine);margin-top:.4em}
 #result{font-size:1rem;margin-top:1.3em;color:var(--pine)}
-footer{display:flex;align-items:flex-start;justify-content:space-between;margin:1.4rem auto 0;border-top:1px solid var(--rule);padding:17px 0 36px;width:min(92%,1320px);font-size:.96rem;gap:1rem}
-footer details{max-width:590px}footer summary{justify-content:flex-end}footer summary:after{margin-left:0}
-footer p{margin:.65em 0}
+footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 1rem;margin:1.4rem auto 0;border-top:1px solid var(--rule);padding:6px 0 max(8px,env(safe-area-inset-bottom));width:min(92%,1320px)}
+.credits{color:var(--bronze);font-size:.78rem;line-height:1.4;white-space:nowrap}
+.credits a{display:inline-flex;align-items:center;min-height:44px;text-decoration-color:var(--rule)}
+.credits a:hover,.credits a:focus-visible{text-decoration-color:currentColor}
 body.still *,body.still *:before,body.still *:after{transition:none!important;animation:none!important}
 @media(min-width:1500px){.home{min-height:min(53vw,950px);display:flex;align-items:center;justify-content:center;flex-direction:column}.intro{width:min(47%,39em)}.watch,.voice{max-width:650px}}
 @media(min-width:820px) and (max-width:1150px){.intro{width:52%}.watch{left:-17.2%}.voice{right:-13%;width:35%}.home .stage:before{top:0;left:-27%}.route{width:95%}}
@@ -207,8 +208,7 @@ body.still *,body.still *:before,body.still *:after{transition:none!important;an
  .record{height:109px;width:134px}.record .mic{width:64px}.record .sound{width:93px;top:18px}
  .lake{width:94%;margin-bottom:1.8rem}
  .next-stage{padding:1.6rem 0 0}
- footer{display:block;width:calc(100% - 42px);padding-top:8px}
- footer summary{justify-content:start}
+ footer{width:calc(100% - 42px);padding-top:4px}
  dialog{padding:0 22px 20px}
 }
 @media(min-width:540px) and (max-width:819px){.stage{margin-top:20px;margin-bottom:24px}}
